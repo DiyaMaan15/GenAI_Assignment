@@ -1,0 +1,242 @@
+[
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 1",
+    "prompt": "Read the abstracts for Paper A and Paper B. Identify the main scientific claim on which they disagree and then choose the conflict type and explain the disagreement in two to four sentences. Base your answer on the abstracts.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "Whether a secure quantum bit commitment protocol exists.",
+      "explanation": "Paper A claims to present a new quantum bit commitment scheme and provides a proof that it is secure against cheating by either participant according to the laws of quantum physics. In contrast, Paper B argues that no quantum bit commitment protocol can be unconditionally secure, stating that the claim of unconditional security does not hold for any such protocol."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"Whether a secure quantum bit commitment protocol exists.\", \"explanation\": \"Paper A claims to present a new quantum bit commitment scheme and provides a proof that it is secure against cheating by either participant according to the laws of quantum physics. In contrast, Paper B argues that no quantum bit commitment protocol can be unconditionally secure, stating that the claim of unconditional security does not hold for any such protocol.\"}",
+    "usage": {
+      "prompt_tokens": 629,
+      "completion_tokens": 99,
+      "total_tokens": 728
+    }
+  },
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 2",
+    "prompt": "Compare the two abstracts in the following order. First, identify the research question they share. Then identify what each paper found and check whether their methods, data or study conditions differ. Use that comparison to state the specific conflicting claim, choose the conflict type, and explain it in two to four sentences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "Whether a secure quantum bit commitment protocol exists.",
+      "explanation": "Paper A claims to present a new quantum bit commitment scheme and provides a complete proof that neither participant can cheat, implying the protocol is secure. In contrast, Paper B proves that no quantum bit commitment protocol can be unconditionally secure, stating that the claim of unconditional security does not hold for any such protocol. These findings are directly opposing regarding the fundamental possibility of secure quantum bit commitment."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"Whether a secure quantum bit commitment protocol exists.\", \"explanation\": \"Paper A claims to present a new quantum bit commitment scheme and provides a complete proof that neither participant can cheat, implying the protocol is secure. In contrast, Paper B proves that no quantum bit commitment protocol can be unconditionally secure, stating that the claim of unconditional security does not hold for any such protocol. These findings are directly opposing regarding the fundamental possibility of secure quantum bit commitment.\"}",
+    "usage": {
+      "prompt_tokens": 646,
+      "completion_tokens": 110,
+      "total_tokens": 756
+    }
+  },
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 3",
+    "prompt": "Use this fictional example as a guide.\n\n        Paper A reports that a fertilizer increased wheat yields by 20%.\n        Paper B tests the same fertilizer at the same dose and reports\n        a 2% increase.\n\n        Example answer:\n        {\n          \"conflicting_claim\": \"The fertilizer increases wheat yields by about 20%.\",\n          \"conflict_type\": \"effect_size_disagreement\",\n          \"explanation\": \"Both papers report an increase in wheat yields. Paper A estimates a 20% increase, while Paper B estimates only 2% at the same dose.\"\n        }\n\n        Now analyze the actual Paper A and Paper B abstracts. Use the same\n        answer format and base your conclusion on those abstracts.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "Quantum bit commitment protocols can be proven unconditionally secure.",
+      "explanation": "Paper A presents a new quantum bit commitment scheme and claims to provide the first complete proof that neither participant can cheat, implying unconditional security. Paper B explicitly refutes this, stating that the claim of unconditional security does not hold for any quantum bit commitment protocol."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"Quantum bit commitment protocols can be proven unconditionally secure.\", \"explanation\": \"Paper A presents a new quantum bit commitment scheme and claims to provide the first complete proof that neither participant can cheat, implying unconditional security. Paper B explicitly refutes this, stating that the claim of unconditional security does not hold for any quantum bit commitment protocol.\"}",
+    "usage": {
+      "prompt_tokens": 745,
+      "completion_tokens": 88,
+      "total_tokens": 833
+    }
+  },
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 4",
+    "prompt": "Identify the most plausible disagreement between the two abstracts.\n        Check which sentence or result in each abstract supports that\n        interpretation. Consider whether differences in methods, populations,\n        or study conditions could explain the apparent conflict. Give the\n        best-supported claim and conflict type. In your two- to four-sentence\n        explanation, mention any missing evidence that would affect your judgment.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "Whether a secure quantum bit commitment protocol exists.",
+      "explanation": "Paper A claims to present the first complete proof of a quantum bit commitment scheme that is secure against all cheating, while Paper B asserts that no such unconditionally secure protocol can exist. This direct opposition regarding the fundamental possibility of secure quantum bit commitment constitutes a contradiction in results. The conflict likely stems from differing assumptions about the security model or the definition of 'unconditional security,' as Paper B specifies a model encompassing all reasonable implementations including relativistic ones, whereas Paper A does not explicitly detail the bounds of its security proof."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"Whether a secure quantum bit commitment protocol exists.\", \"explanation\": \"Paper A claims to present the first complete proof of a quantum bit commitment scheme that is secure against all cheating, while Paper B asserts that no such unconditionally secure protocol can exist. This direct opposition regarding the fundamental possibility of secure quantum bit commitment constitutes a contradiction in results. The conflict likely stems from differing assumptions about the security model or the definition of 'unconditional security,' as Paper B specifies a model encompassing all reasonable implementations including relativistic ones, whereas Paper A does not explicitly detail the bounds of its security proof.\"}",
+    "usage": {
+      "prompt_tokens": 665,
+      "completion_tokens": 138,
+      "total_tokens": 803
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 1",
+    "prompt": "Read the abstracts for Paper A and Paper B. Identify the main scientific claim on which they disagree and then choose the conflict type and explain the disagreement in two to four sentences. Base your answer on the abstracts.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "Whether the LICO method consistently improves image classification performance and interpretability metrics compared to baseline methods.",
+      "explanation": "Paper A claims that LICO achieves significant improvements in both classification performance and the explainability of attention maps across multiple datasets. Paper B explicitly states that it was mostly unable to reproduce these results, finding no consistent improvements in either classification performance or interpretability measures when applying the LICO method."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"Whether the LICO method consistently improves image classification performance and interpretability metrics compared to baseline methods.\", \"explanation\": \"Paper A claims that LICO achieves significant improvements in both classification performance and the explainability of attention maps across multiple datasets. Paper B explicitly states that it was mostly unable to reproduce these results, finding no consistent improvements in either classification performance or interpretability measures when applying the LICO method.\"}",
+    "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 100,
+      "total_tokens": 761
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 2",
+    "prompt": "Compare the two abstracts in the following order. First, identify the research question they share. Then identify what each paper found and check whether their methods, data or study conditions differ. Use that comparison to state the specific conflicting claim, choose the conflict type, and explain it in two to four sentences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "Paper A claims that LICO significantly improves both the explainability of attention maps and the classification performance of existing models, whereas Paper B reports that they were mostly unable to reproduce these results, finding no consistent improvement in classification performance or interpretability measures.",
+      "explanation": "Paper B explicitly states that it investigates the claims made by Lei et al. (2023), which refers to the authors of Paper A. While Paper A reports significant improvements in both classification accuracy and interpretability using LICO, Paper B conducts a reproducibility study and fails to observe these consistent benefits. This constitutes a direct failure to replicate the original findings, regardless of the specific methodological details used in the replication attempt."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"Paper A claims that LICO significantly improves both the explainability of attention maps and the classification performance of existing models, whereas Paper B reports that they were mostly unable to reproduce these results, finding no consistent improvement in classification performance or interpretability measures.\", \"explanation\": \"Paper B explicitly states that it investigates the claims made by Lei et al. (2023), which refers to the authors of Paper A. While Paper A reports significant improvements in both classification accuracy and interpretability using LICO, Paper B conducts a reproducibility study and fails to observe these consistent benefits. This constitutes a direct failure to replicate the original findings, regardless of the specific methodological details used in the replication attempt.\"}",
+    "usage": {
+      "prompt_tokens": 678,
+      "completion_tokens": 159,
+      "total_tokens": 837
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 3",
+    "prompt": "Use this fictional example as a guide.\n\n        Paper A reports that a fertilizer increased wheat yields by 20%.\n        Paper B tests the same fertilizer at the same dose and reports\n        a 2% increase.\n\n        Example answer:\n        {\n          \"conflicting_claim\": \"The fertilizer increases wheat yields by about 20%.\",\n          \"conflict_type\": \"effect_size_disagreement\",\n          \"explanation\": \"Both papers report an increase in wheat yields. Paper A estimates a 20% increase, while Paper B estimates only 2% at the same dose.\"\n        }\n\n        Now analyze the actual Paper A and Paper B abstracts. Use the same\n        answer format and base your conclusion on those abstracts.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "LICO improves classification performance and generates more explainable attention maps.",
+      "explanation": "Paper A claims that LICO achieves significant improvements in both classification performance and the quality of explainable attention maps. Paper B, which explicitly investigates the reproducibility of Lei et al. (2023)'s LICO method, reports that they were mostly unable to reproduce these results, finding no consistent improvements in either classification performance or interpretability measures."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"LICO improves classification performance and generates more explainable attention maps.\", \"explanation\": \"Paper A claims that LICO achieves significant improvements in both classification performance and the quality of explainable attention maps. Paper B, which explicitly investigates the reproducibility of Lei et al. (2023)'s LICO method, reports that they were mostly unable to reproduce these results, finding no consistent improvements in either classification performance or interpretability measures.\"}",
+    "usage": {
+      "prompt_tokens": 777,
+      "completion_tokens": 108,
+      "total_tokens": 885
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 4",
+    "prompt": "Identify the most plausible disagreement between the two abstracts.\n        Check which sentence or result in each abstract supports that\n        interpretation. Consider whether differences in methods, populations,\n        or study conditions could explain the apparent conflict. Give the\n        best-supported claim and conflict type. In your two- to four-sentence\n        explanation, mention any missing evidence that would affect your judgment.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "Paper A claims LICO significantly improves both explainability and classification performance, while Paper B reports being mostly unable to reproduce these improvements.",
+      "explanation": "Paper A asserts that LICO achieves significant improvements in attention map explainability and classification performance without inference overhead, whereas Paper B explicitly states they were unable to reproduce these results using similar architectures and interpretability methods. This constitutes a replication failure because the later study attempts to verify the specific claims of the earlier work but finds the effects are not consistent. Missing evidence regarding the specific hyperparameters, data splits, or evaluation metrics used in Paper A's original experiments would be necessary to determine if the discrepancy stems from methodological nuances or a fundamental flaw in the original claim."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"Paper A claims LICO significantly improves both explainability and classification performance, while Paper B reports being mostly unable to reproduce these improvements.\", \"explanation\": \"Paper A asserts that LICO achieves significant improvements in attention map explainability and classification performance without inference overhead, whereas Paper B explicitly states they were unable to reproduce these results using similar architectures and interpretability methods. This constitutes a replication failure because the later study attempts to verify the specific claims of the earlier work but finds the effects are not consistent. Missing evidence regarding the specific hyperparameters, data splits, or evaluation metrics used in Paper A's original experiments would be necessary to determine if the discrepancy stems from methodological nuances or a fundamental flaw in the original claim.\"}",
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 161,
+      "total_tokens": 858
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 1",
+    "prompt": "Read the abstracts for Paper A and Paper B. Identify the main scientific claim on which they disagree and then choose the conflict type and explain the disagreement in two to four sentences. Base your answer on the abstracts.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "The effectiveness of browser security warnings in preventing users from proceeding to unsafe sites.",
+      "explanation": "Paper A concludes that current SSL warnings are largely ineffective, with \"far too many\" participants exhibiting dangerous behavior, suggesting that warnings should be minimized or replaced by blocking. In contrast, Paper B argues that security warnings \"can be effective in practice,\" citing data where users ignored only a third of Firefox SSL warnings, and explicitly advises against dismissing the goal of communicating security information to end users."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"The effectiveness of browser security warnings in preventing users from proceeding to unsafe sites.\", \"explanation\": \"Paper A concludes that current SSL warnings are largely ineffective, with \\\"far too many\\\" participants exhibiting dangerous behavior, suggesting that warnings should be minimized or replaced by blocking. In contrast, Paper B argues that security warnings \\\"can be effective in practice,\\\" citing data where users ignored only a third of Firefox SSL warnings, and explicitly advises against dismissing the goal of communicating security information to end users.\"}",
+    "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 117,
+      "total_tokens": 697
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 2",
+    "prompt": "Compare the two abstracts in the following order. First, identify the research question they share. Then identify what each paper found and check whether their methods, data or study conditions differ. Use that comparison to state the specific conflicting claim, choose the conflict type, and explain it in two to four sentences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "Whether browser security warnings are effective at preventing users from proceeding with unsafe connections.",
+      "explanation": "Paper A concludes that current warnings are largely ineffective, noting that \"far too many participants exhibited dangerous behavior\" in all conditions, and suggests minimizing warnings altogether. In contrast, Paper B argues that warnings \"can be effective in practice,\" citing field data where users ignored only a fraction of malware and phishing warnings, thereby challenging the notion that warnings are universally ineffective. While Paper A relies on a controlled laboratory study with 100 participants, Paper B uses large-scale in-situ telemetry from over 25 million impressions, leading to opposing conclusions about the general efficacy of these security mechanisms."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"Whether browser security warnings are effective at preventing users from proceeding with unsafe connections.\", \"explanation\": \"Paper A concludes that current warnings are largely ineffective, noting that \\\"far too many participants exhibited dangerous behavior\\\" in all conditions, and suggests minimizing warnings altogether. In contrast, Paper B argues that warnings \\\"can be effective in practice,\\\" citing field data where users ignored only a fraction of malware and phishing warnings, thereby challenging the notion that warnings are universally ineffective. While Paper A relies on a controlled laboratory study with 100 participants, Paper B uses large-scale in-situ telemetry from over 25 million impressions, leading to opposing conclusions about the general efficacy of these security mechanisms.\"}",
+    "usage": {
+      "prompt_tokens": 597,
+      "completion_tokens": 157,
+      "total_tokens": 754
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 3",
+    "prompt": "Use this fictional example as a guide.\n\n        Paper A reports that a fertilizer increased wheat yields by 20%.\n        Paper B tests the same fertilizer at the same dose and reports\n        a 2% increase.\n\n        Example answer:\n        {\n          \"conflicting_claim\": \"The fertilizer increases wheat yields by about 20%.\",\n          \"conflict_type\": \"effect_size_disagreement\",\n          \"explanation\": \"Both papers report an increase in wheat yields. Paper A estimates a 20% increase, while Paper B estimates only 2% at the same dose.\"\n        }\n\n        Now analyze the actual Paper A and Paper B abstracts. Use the same\n        answer format and base your conclusion on those abstracts.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "The effectiveness of browser security warnings in preventing users from proceeding to unsafe sites.",
+      "explanation": "Paper A concludes that warnings are largely ineffective, stating that 'far too many participants exhibited dangerous behavior in all warning conditions' and suggesting that warnings should be minimized or replaced by blocking. In contrast, Paper B argues that security warnings 'can be effective in practice' and explicitly refutes the notion that they are ineffective, citing data where users stopped proceeding in a significant portion of cases (e.g., 75% for Chrome malware/phishing warnings)."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"The effectiveness of browser security warnings in preventing users from proceeding to unsafe sites.\", \"explanation\": \"Paper A concludes that warnings are largely ineffective, stating that 'far too many participants exhibited dangerous behavior in all warning conditions' and suggesting that warnings should be minimized or replaced by blocking. In contrast, Paper B argues that security warnings 'can be effective in practice' and explicitly refutes the notion that they are ineffective, citing data where users stopped proceeding in a significant portion of cases (e.g., 75% for Chrome malware/phishing warnings).\"}",
+    "usage": {
+      "prompt_tokens": 696,
+      "completion_tokens": 130,
+      "total_tokens": 826
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 4",
+    "prompt": "Identify the most plausible disagreement between the two abstracts.\n        Check which sentence or result in each abstract supports that\n        interpretation. Consider whether differences in methods, populations,\n        or study conditions could explain the apparent conflict. Give the\n        best-supported claim and conflict type. In your two- to four-sentence\n        explanation, mention any missing evidence that would affect your judgment.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.3,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "definition_scope_mismatch",
+      "conflicting_claim": "The effectiveness of SSL security warnings in preventing users from proceeding to unsafe connections.",
+      "explanation": "Paper A concludes that warnings are largely ineffective because a significant portion of lab participants exhibited dangerous behavior, whereas Paper B argues warnings are effective in practice because a majority of users in a field study did not proceed through most warnings. This conflict arises from a scope mismatch: Paper A uses a controlled laboratory setting with a small sample (n=100) that may not reflect real-world user behavior, while Paper B relies on large-scale in-situ telemetry (n=25 million) that captures actual user decisions in natural contexts. Missing evidence regarding the specific types of websites or threat levels involved in the SSL warnings in Paper B would help clarify if the high continuation rate for Chrome's SSL warnings is due to benign false positives rather than actual security failures."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"definition_scope_mismatch\", \"conflicting_claim\": \"The effectiveness of SSL security warnings in preventing users from proceeding to unsafe connections.\", \"explanation\": \"Paper A concludes that warnings are largely ineffective because a significant portion of lab participants exhibited dangerous behavior, whereas Paper B argues warnings are effective in practice because a majority of users in a field study did not proceed through most warnings. This conflict arises from a scope mismatch: Paper A uses a controlled laboratory setting with a small sample (n=100) that may not reflect real-world user behavior, while Paper B relies on large-scale in-situ telemetry (n=25 million) that captures actual user decisions in natural contexts. Missing evidence regarding the specific types of websites or threat levels involved in the SSL warnings in Paper B would help clarify if the high continuation rate for Chrome's SSL warnings is due to benign false positives rather than actual security failures.\"}",
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 190,
+      "total_tokens": 806
+    }
+  }
+]

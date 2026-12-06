@@ -1,0 +1,21 @@
+{
+  "pair_id": "maan-pair3",
+  "domain": "usable security",
+  "paper_a": {
+    "title": "Crying Wolf: An Empirical Study of SSL Warning Effectiveness",
+    "authors": "Joshua Sunshine, Serge Egelman, Hazim Almuhimedi, Neha Atri, and Lorrie Faith Cranor",
+    "year": 2009,
+    "doi_or_url": "https://www.usenix.org/legacy/event/sec09/tech/full_papers/sunshine.pdf"
+  },
+  "paper_b": {
+    "title": "Alice in Warningland: A Large-Scale Field Study of Browser Security Warning Effectiveness",
+    "authors": "Devdatta Akhawe and Adrienne Porter Felt",
+    "year": 2013,
+    "doi_or_url": "https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_akhawe.pdf"
+  },
+  "conflicting_claim": "Most users continue past Firefox's SSL certificate warnings.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Table 5 shows that 55% of participants continued past the Firefox 3 warning in the bank task and 60% did so in the library task.",
+  "evidence_b": "Section 5.2 reports that users continued past 33% of Firefox beta SSL warnings during normal browsing. Section 7.2 compares that result with the earlier lab study.",
+  "explanation": "The first study gave people specific tasks in a lab. The second recorded what people did while browsing normally. The setting and the updated warning wording could both have contributed to the lower rate in the field study."
+}

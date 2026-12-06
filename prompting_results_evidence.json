@@ -1,0 +1,222 @@
+[
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 1",
+    "prompt": "Read the evidence for Paper A and Paper B. Identify the main scientific claim on which they disagree and then choose the conflict type and explain the disagreement in two to four sentences. Base your answer on the evidences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "The security of the Brassard et al. (1993) bit commitment protocol",
+      "explanation": "Paper A claims that its proposed quantum bit commitment protocol is secure against cheating by either party with only exponentially small probability. Paper B explicitly states that this result was wrong and demonstrates that the protocol is actually insecure, thereby failing to uphold the security claim made in the earlier work."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"The security of the Brassard et al. (1993) bit commitment protocol\", \"explanation\": \"Paper A claims that its proposed quantum bit commitment protocol is secure against cheating by either party with only exponentially small probability. Paper B explicitly states that this result was wrong and demonstrates that the protocol is actually insecure, thereby failing to uphold the security claim made in the earlier work.\"}",
+    "usage": {
+      "prompt_tokens": 434,
+      "completion_tokens": 97,
+      "total_tokens": 531
+    }
+  },
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 2",
+    "prompt": "Compare the two evidences in the following order. First, identify the research question they share. Then identify what each paper found and check whether their methods, data or study conditions differ. Use that comparison to state the specific conflicting claim, choose the conflict type, and explain it in two to four sentences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "Whether an unconditionally secure quantum bit commitment protocol exists.",
+      "explanation": "Paper A claims that the proposed protocol is secure against cheating by either party with only exponentially small probability, implying unconditional security. Paper B explicitly states that this result was wrong and proves that unconditionally secure bit commitment is impossible without trusted devices. The studies address the same research question regarding the security of quantum bit commitment but reach opposite conclusions about the existence of such a protocol."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"Whether an unconditionally secure quantum bit commitment protocol exists.\", \"explanation\": \"Paper A claims that the proposed protocol is secure against cheating by either party with only exponentially small probability, implying unconditional security. Paper B explicitly states that this result was wrong and proves that unconditionally secure bit commitment is impossible without trusted devices. The studies address the same research question regarding the security of quantum bit commitment but reach opposite conclusions about the existence of such a protocol.\"}",
+    "usage": {
+      "prompt_tokens": 452,
+      "completion_tokens": 109,
+      "total_tokens": 561
+    }
+  },
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 3",
+    "prompt": "Use this fictional example as a guide.\n\n        Paper A reports that a fertilizer increased wheat yields by 20%.\n        Paper B tests the same fertilizer at the same dose and reports\n        a 2% increase.\n\n        Example answer:\n        {\n          \"conflicting_claim\": \"The fertilizer increases wheat yields by about 20%.\",\n          \"conflict_type\": \"effect_size_disagreement\",\n          \"explanation\": \"Both papers report an increase in wheat yields. Paper A estimates a 20% increase, while Paper B estimates only 2% at the same dose.\"\n        }\n\n        Now analyze the actual Paper A and Paper B evidences. Use the same\n        answer format and base your conclusion on those evidences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "contradictory_results",
+      "conflicting_claim": "The Brassard et al. (1993) protocol provides unconditional security for bit commitment.",
+      "explanation": "Paper A claims that the proposed bit commitment protocol is secure under quantum physics laws, with cheating probabilities being exponentially small. Paper B explicitly states that this result was wrong, demonstrating that the protocol is not secure and that unconditionally secure bit commitment is impossible without trusted devices."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"contradictory_results\", \"conflicting_claim\": \"The Brassard et al. (1993) protocol provides unconditional security for bit commitment.\", \"explanation\": \"Paper A claims that the proposed bit commitment protocol is secure under quantum physics laws, with cheating probabilities being exponentially small. Paper B explicitly states that this result was wrong, demonstrating that the protocol is not secure and that unconditionally secure bit commitment is impossible without trusted devices.\"}",
+    "usage": {
+      "prompt_tokens": 551,
+      "completion_tokens": 98,
+      "total_tokens": 649
+    }
+  },
+  {
+    "pair_id": "maan-pair1",
+    "strategy": "Prompt 4",
+    "prompt": "Identify the most plausible disagreement between the two evidences.\n        Check which sentence or result in each evidence supports that\n        interpretation. Consider whether differences in methods, populations,\n        or study conditions could explain the apparent conflict. Give the\n        best-supported claim and conflict type. In your two- to four-sentence\n        explanation, mention any missing evidence that would affect your judgment.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": null,
+    "api_error": "RateLimitError"
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 1",
+    "prompt": "Read the evidence for Paper A and Paper B. Identify the main scientific claim on which they disagree and then choose the conflict type and explain the disagreement in two to four sentences. Base your answer on the evidences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "Whether the LICO method improves classification accuracy on CIFAR-100 with limited training data.",
+      "explanation": "Paper A reports that LICO improves the test accuracy of a Wide ResNet baseline from 32.3% to 35.5% on CIFAR-100 with 2,500 labeled images. In contrast, Paper B explicitly states it is attempting to reproduce the LICO paper's results and finds that LICO actually decreases test accuracy significantly, dropping from 28.5% to 18.6% on the same dataset and subset size. This constitutes a failure to replicate the original positive finding."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"Whether the LICO method improves classification accuracy on CIFAR-100 with limited training data.\", \"explanation\": \"Paper A reports that LICO improves the test accuracy of a Wide ResNet baseline from 32.3% to 35.5% on CIFAR-100 with 2,500 labeled images. In contrast, Paper B explicitly states it is attempting to reproduce the LICO paper's results and finds that LICO actually decreases test accuracy significantly, dropping from 28.5% to 18.6% on the same dataset and subset size. This constitutes a failure to replicate the original positive finding.\"}",
+    "usage": {
+      "prompt_tokens": 484,
+      "completion_tokens": 154,
+      "total_tokens": 638
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 2",
+    "prompt": "Compare the two evidences in the following order. First, identify the research question they share. Then identify what each paper found and check whether their methods, data or study conditions differ. Use that comparison to state the specific conflicting claim, choose the conflict type, and explain it in two to four sentences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "Whether LICO improves classification accuracy on CIFAR-100 with limited data (2,500 images) compared to the Wide ResNet baseline.",
+      "explanation": "Paper A reports that LICO improves accuracy from 32.3% to 35.5% on CIFAR-100 with 2,500 labeled images. Paper B attempts to reproduce these results but finds that LICO significantly decreases accuracy from 28.5% to 18.6% under the same data constraints. Since Paper B explicitly states its goal is to reproduce the main parts of the LICO paper and fails to observe the reported improvement, this constitutes a replication failure."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"Whether LICO improves classification accuracy on CIFAR-100 with limited data (2,500 images) compared to the Wide ResNet baseline.\", \"explanation\": \"Paper A reports that LICO improves accuracy from 32.3% to 35.5% on CIFAR-100 with 2,500 labeled images. Paper B attempts to reproduce these results but finds that LICO significantly decreases accuracy from 28.5% to 18.6% under the same data constraints. Since Paper B explicitly states its goal is to reproduce the main parts of the LICO paper and fails to observe the reported improvement, this constitutes a replication failure.\"}",
+    "usage": {
+      "prompt_tokens": 502,
+      "completion_tokens": 162,
+      "total_tokens": 664
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 3",
+    "prompt": "Use this fictional example as a guide.\n\n        Paper A reports that a fertilizer increased wheat yields by 20%.\n        Paper B tests the same fertilizer at the same dose and reports\n        a 2% increase.\n\n        Example answer:\n        {\n          \"conflicting_claim\": \"The fertilizer increases wheat yields by about 20%.\",\n          \"conflict_type\": \"effect_size_disagreement\",\n          \"explanation\": \"Both papers report an increase in wheat yields. Paper A estimates a 20% increase, while Paper B estimates only 2% at the same dose.\"\n        }\n\n        Now analyze the actual Paper A and Paper B evidences. Use the same\n        answer format and base your conclusion on those evidences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "LICO improves classification accuracy on CIFAR-100 with limited training data.",
+      "explanation": "Paper A reports that LICO increases the test accuracy of Wide ResNet on CIFAR-100 (2,500 labeled images) from 32.3% to 35.5%. Paper B explicitly states it aimed to reproduce the LICO paper and found that LICO actually decreased test accuracy from 28.5% to 18.6% on the same dataset and subset size, failing to reproduce the positive effect."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"LICO improves classification accuracy on CIFAR-100 with limited training data.\", \"explanation\": \"Paper A reports that LICO increases the test accuracy of Wide ResNet on CIFAR-100 (2,500 labeled images) from 32.3% to 35.5%. Paper B explicitly states it aimed to reproduce the LICO paper and found that LICO actually decreased test accuracy from 28.5% to 18.6% on the same dataset and subset size, failing to reproduce the positive effect.\"}",
+    "usage": {
+      "prompt_tokens": 601,
+      "completion_tokens": 135,
+      "total_tokens": 736
+    }
+  },
+  {
+    "pair_id": "maan-pair2",
+    "strategy": "Prompt 4",
+    "prompt": "Identify the most plausible disagreement between the two evidences.\n        Check which sentence or result in each evidence supports that\n        interpretation. Consider whether differences in methods, populations,\n        or study conditions could explain the apparent conflict. Give the\n        best-supported claim and conflict type. In your two- to four-sentence\n        explanation, mention any missing evidence that would affect your judgment.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "replication_failure",
+      "conflicting_claim": "LICO improves classification accuracy on CIFAR-100 with limited data (Lei et al. 2023) versus LICO decreases test accuracy on the same setup (Fletcher et al. 2024).",
+      "explanation": "Paper A reports a significant accuracy improvement (35.5% vs. 32.3%) for LICO, while Paper B explicitly attempts to reproduce these results and finds a substantial decrease (18.6% vs. 28.5%). The conflict is best explained as a replication failure because Paper B uses the same dataset and sample size but fails to observe the positive effect, potentially due to unreported hyperparameters or implementation details in the original study. Missing evidence regarding the specific training protocols or seed sensitivity in Paper A would be needed to determine if the discrepancy stems from methodological nuances or a fundamental flaw in the original claim."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"replication_failure\", \"conflicting_claim\": \"LICO improves classification accuracy on CIFAR-100 with limited data (Lei et al. 2023) versus LICO decreases test accuracy on the same setup (Fletcher et al. 2024).\", \"explanation\": \"Paper A reports a significant accuracy improvement (35.5% vs. 32.3%) for LICO, while Paper B explicitly attempts to reproduce these results and finds a substantial decrease (18.6% vs. 28.5%). The conflict is best explained as a replication failure because Paper B uses the same dataset and sample size but fails to observe the positive effect, potentially due to unreported hyperparameters or implementation details in the original study. Missing evidence regarding the specific training protocols or seed sensitivity in Paper A would be needed to determine if the discrepancy stems from methodological nuances or a fundamental flaw in the original claim.\"}",
+    "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 203,
+      "total_tokens": 724
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 1",
+    "prompt": "Read the evidence for Paper A and Paper B. Identify the main scientific claim on which they disagree and then choose the conflict type and explain the disagreement in two to four sentences. Base your answer on the evidences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "methodological_disagreement",
+      "conflicting_claim": "The clickthrough rate for Mozilla Firefox SSL warnings is significantly higher in laboratory settings (55-60%) than in field studies (33.0%).",
+      "explanation": "Paper A reports a 55-60% clickthrough rate for Firefox 3 warnings in a controlled laboratory environment, while Paper B reports a much lower 33.0% rate for Firefox in a field study. Paper B explicitly attributes this discrepancy to methodological differences, noting that laboratory studies struggle to reproduce real browsing behavior and that changes in warning wording between versions may also contribute to the gap."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"methodological_disagreement\", \"conflicting_claim\": \"The clickthrough rate for Mozilla Firefox SSL warnings is significantly higher in laboratory settings (55-60%) than in field studies (33.0%).\", \"explanation\": \"Paper A reports a 55-60% clickthrough rate for Firefox 3 warnings in a controlled laboratory environment, while Paper B reports a much lower 33.0% rate for Firefox in a field study. Paper B explicitly attributes this discrepancy to methodological differences, noting that laboratory studies struggle to reproduce real browsing behavior and that changes in warning wording between versions may also contribute to the gap.\"}",
+    "usage": {
+      "prompt_tokens": 480,
+      "completion_tokens": 141,
+      "total_tokens": 621
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 2",
+    "prompt": "Compare the two evidences in the following order. First, identify the research question they share. Then identify what each paper found and check whether their methods, data or study conditions differ. Use that comparison to state the specific conflicting claim, choose the conflict type, and explain it in two to four sentences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "methodological_disagreement",
+      "conflicting_claim": "The clickthrough rate for the Firefox SSL warning is approximately 55-60% (Sunshine et al., 2009) versus 33.0% (Akhawe and Felt, 2013).",
+      "explanation": "Sunshine et al. (2009) reported a 55-60% clickthrough rate for the Firefox 3 warning in a laboratory setting, while Akhawe and Felt (2013) found a significantly lower 33.0% rate for a similar Firefox warning. Akhawe and Felt attribute this discrepancy to differences in the specific wording of the warnings and the inherent difficulty of replicating real-world browsing behavior in a controlled laboratory environment, suggesting that methodological and contextual variations led to the differing conclusions."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"methodological_disagreement\", \"conflicting_claim\": \"The clickthrough rate for the Firefox SSL warning is approximately 55-60% (Sunshine et al., 2009) versus 33.0% (Akhawe and Felt, 2013).\", \"explanation\": \"Sunshine et al. (2009) reported a 55-60% clickthrough rate for the Firefox 3 warning in a laboratory setting, while Akhawe and Felt (2013) found a significantly lower 33.0% rate for a similar Firefox warning. Akhawe and Felt attribute this discrepancy to differences in the specific wording of the warnings and the inherent difficulty of replicating real-world browsing behavior in a controlled laboratory environment, suggesting that methodological and contextual variations led to the differing conclusions.\"}",
+    "usage": {
+      "prompt_tokens": 498,
+      "completion_tokens": 190,
+      "total_tokens": 688
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 3",
+    "prompt": "Use this fictional example as a guide.\n\n        Paper A reports that a fertilizer increased wheat yields by 20%.\n        Paper B tests the same fertilizer at the same dose and reports\n        a 2% increase.\n\n        Example answer:\n        {\n          \"conflicting_claim\": \"The fertilizer increases wheat yields by about 20%.\",\n          \"conflict_type\": \"effect_size_disagreement\",\n          \"explanation\": \"Both papers report an increase in wheat yields. Paper A estimates a 20% increase, while Paper B estimates only 2% at the same dose.\"\n        }\n\n        Now analyze the actual Paper A and Paper B evidences. Use the same\n        answer format and base your conclusion on those evidences.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": {
+      "conflict_type": "methodological_disagreement",
+      "conflicting_claim": "The clickthrough rate for the Mozilla Firefox SSL warning is approximately 55-60%.",
+      "explanation": "Paper A (Sunshine et al., 2009) reports clickthrough rates of 55% and 60% for the Firefox 3 warning in a laboratory study. Paper B (Akhawe and Felt, 2013) reports a significantly lower clickthrough rate of 33.0% for the Mozilla Firefox (beta channel) warning. Paper B explicitly attributes this discrepancy to methodological differences, noting that Paper A used a laboratory setting which makes it difficult to reproduce real browsing behavior, and also cites changes in warning wording between versions as a factor."
+    },
+    "finish_reason": "stop",
+    "raw_response": "{\"conflict_type\": \"methodological_disagreement\", \"conflicting_claim\": \"The clickthrough rate for the Mozilla Firefox SSL warning is approximately 55-60%.\", \"explanation\": \"Paper A (Sunshine et al., 2009) reports clickthrough rates of 55% and 60% for the Firefox 3 warning in a laboratory study. Paper B (Akhawe and Felt, 2013) reports a significantly lower clickthrough rate of 33.0% for the Mozilla Firefox (beta channel) warning. Paper B explicitly attributes this discrepancy to methodological differences, noting that Paper A used a laboratory setting which makes it difficult to reproduce real browsing behavior, and also cites changes in warning wording between versions as a factor.\"}",
+    "usage": {
+      "prompt_tokens": 597,
+      "completion_tokens": 167,
+      "total_tokens": 764
+    }
+  },
+  {
+    "pair_id": "maan-pair3",
+    "strategy": "Prompt 4",
+    "prompt": "Identify the most plausible disagreement between the two evidences.\n        Check which sentence or result in each evidence supports that\n        interpretation. Consider whether differences in methods, populations,\n        or study conditions could explain the apparent conflict. Give the\n        best-supported claim and conflict type. In your two- to four-sentence\n        explanation, mention any missing evidence that would affect your judgment.",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0.5,
+    "max_completion_tokens": 5000,
+    "prediction": null,
+    "api_error": "RateLimitError"
+  }
+]

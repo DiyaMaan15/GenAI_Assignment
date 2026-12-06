@@ -1,0 +1,21 @@
+{
+  "pair_id": "maan-pair1",
+  "domain": "quantum cryptography",
+  "paper_a": {
+    "title": "A Quantum Bit Commitment Scheme Provably Unbreakable by Both Parties",
+    "authors": "Gilles Brassard, Claude Crépeau, Richard Jozsa, and Denis Langlois",
+    "year": 1993,
+    "doi_or_url": "https://crypto.cs.mcgill.ca/~crepeau/PDF/ASPUBLISHED/BCJL93.pdf"
+  },
+  "paper_b": {
+    "title": "Unconditionally Secure Quantum Bit Commitment Is Impossible",
+    "authors": "Dominic Mayers",
+    "year": 1997,
+    "doi_or_url": "https://doi.org/10.1103/PhysRevLett.78.3414"
+  },
+  "conflicting_claim": "The BCJL quantum bit commitment protocol stays secure even if either person has unlimited computing power.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 4 says either person's chance of cheating is very small and gets smaller as the protocol is scaled up.",
+  "evidence_b": "The introduction says that the BCJL security claim was wrong. Section e gives the proof that rules out unconditional security under the paper's assumptions.",
+  "explanation": "The original paper said the protocol keeps the chosen bit hidden and prevents the sender from changing it. Mayers showed that, under his model, a protocol that keeps the bit hidden can still let the sender change it later."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "maan-pair2",
+  "domain": "computer vision",
+  "paper_a": {
+    "title": "LICO: Explainable Models with Language-Image Consistency",
+    "authors": "Yiming Lei, Zilong Li, Yangyang Li, Junping Zhang, and Hongming Shan",
+    "year": 2023,
+    "doi_or_url": "https://papers.nips.cc/paper_files/paper/2023/file/c2eac51b6353a4441e8b7426f8e8db78-Paper-Conference.pdf"
+  },
+  "paper_b": {
+    "title": "Reproducibility study of “LICO: Explainable Models with Language-Image Consistency”",
+    "authors": "Luan Fletcher, Robert van der Klis, Martin Sedláček, Stefan Vasilev, and Christos Athanasiadis",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2410.13989"
+  },
+  "conflicting_claim": "Adding LICO improves accuracy on CIFAR-100 when the model is trained on 2,500 labeled images.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "In Section 4.4, Table 3, the Wide ResNet model scored 32.3% without LICO and 35.5% with LICO.",
+  "evidence_b": "In Section 4.2, Table 2, the repeat study got 28.5% without LICO and 18.6% with LICO.",
+  "explanation": "Both teams tested LICO with 2,500 CIFAR-100 training images. The first team saw accuracy go up, while the second team saw it go down. The second team suggested that missing details about the original training setup might explain part of the gap."
+}
